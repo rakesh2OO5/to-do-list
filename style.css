@@ -1,0 +1,38 @@
+marquee{
+    background: rgba(86, 81, 81, 0.734);
+}
+hr{
+    border-block-color: rgba(23, 21, 21, 0.248);
+}
+body{
+    background: rgb(153, 68, 232);
+    color: rgb(214, 210, 210);
+}
+div{
+    text-align: center;
+    justify-content: center;
+    flex: auto;
+}
+ol{
+    list-style: none;
+}
+.main{
+    height: 150px;
+    margin-top: 60px;
+}
+.secondary{
+    margin-bottom: 60px;
+}
+.footer{
+    color:black;
+    background-color: rgb(84, 84, 130);
+    height: 300px;
+}
+.hw{
+    margin-top: 25px;
+    height: 75px;
+    width: 500px;
+}
+.fc{
+    color: black;
+}
